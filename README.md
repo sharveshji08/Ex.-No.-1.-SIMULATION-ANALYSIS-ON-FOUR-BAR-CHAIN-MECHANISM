@@ -54,9 +54,16 @@
 
 ## Output:
 
+<img width="1208" height="775" alt="WhatsApp Image 2026-12-08 at 9 28 12 PM" src="https://github.com/user-attachments/assets/2ccd6005-e59c-474d-a85a-cead6a581919" />
 
-### Name:
-### Register Number: 
+<img width="1266" height="676" alt="WhatsApp Image 2026-12-08 at 9 28 13 PM" src="https://github.com/user-attachments/assets/f6e29911-bed2-4067-9bc0-a3eb1d9641f6" />
+
+<img width="1004" height="480" alt="WhatsApp Image 2026-12-08 at 9 28 14 PM" src="https://github.com/user-attachments/assets/aab7e9a1-f1c1-4ca5-a408-87ec64164a4d" />
+
+
+
+### Name: B.A.SHARVESHJI
+### Register Number: 26018314
 
 ## RESULT:
  ### Thus the displacement & velocity analysis for the given four bar chain mechanism is simulated.
